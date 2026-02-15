@@ -1,6 +1,6 @@
 # vim:set ft=dockerfile:
 
-FROM cimg/ruby:4.0.1
+FROM vitalinfo/ruby:4.0.1
 
 LABEL maintainer="Community & Partner Engineering Team <community-partner@circleci.com>"
 
